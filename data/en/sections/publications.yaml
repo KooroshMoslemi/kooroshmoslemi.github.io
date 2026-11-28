@@ -23,9 +23,9 @@ buttons:
 publications:
 - title: Minimizing Cover Time in Multi-Agent Variational Option Discovery
   publishedIn:
-    name: (Under Review)
+    name: SAC 2027 (IRMAS Track)
     # date: 7 June 2020
-    # url: https://example.com
+    url: https://sac2027-irmas.isr.uc.pt/
   authors:
   - name: Koorosh Moslemi
     url: https://scholar.google.com/citations?user=ZN1eWujwKiAC&hl=en

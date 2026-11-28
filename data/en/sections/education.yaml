@@ -24,6 +24,11 @@ degrees:
       content: Test-Time Adaptive Team-Aware Hierarchical Planning in Cooperative Multi-Agent Reinforcement Learning
     - name: Supervisor
       content: Prof. Chi-Guhn Lee
+    - name: Awards
+      content: |-
+        - Edwin Edward Hart Graduate Award
+        - MIE Graduate Student Conference Grant
+        - UofT Graduate School Fellowship
   extracurricularActivities: #(optional)
   - University of Toronto Formula Racing (UTFR) - Working on Model Predictive Contouring Control (MPCC) in Driverless Vehicle (DV) division.
   - University of Toronto Aerospace Team (UTAT) - Working on planning and control for a hybrid V/STOL aircraft in Unmanned Aerial Systems (UAS) division.
