@@ -19,4 +19,21 @@ class="center"
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Selection&lt;/strong&gt;:&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;strong&gt;Selection&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Selection_%28genetic_algorithm%29#Roulette_Wheel_Selection" target="_blank" rel="noopener"&gt;Roulette Wheel Selection&lt;/a&gt; was utilized for the selection step.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Crossover and Mutation&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A uniform crossover was used as follows:
+&lt;img src="https://drive.google.com/thumbnail?id=1LHsOGQDDpAAvYr5uz2NmEFiJjPtZRakv&amp;amp;sz=w640-h480"
+alt="Uniform Crossover"
+class="center"
+&gt;
+&lt;/li&gt;
+&lt;li&gt;The initial population was not entirely random. Instead, the process considered the network&amp;rsquo;s existing connections to avoid uninteresting divisions of unconnected nodes. This approach restricts the search space and promotes faster convergence.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item></channel></rss>

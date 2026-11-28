@@ -19,7 +19,24 @@ class="center"
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Selection&lt;/strong&gt;:&lt;/p&gt;</description></item><item><title>Solving a Real Examination Timetabling Problem</title><link>https://kooroshmoslemi.github.io/posts/examination-timetabling/</link><pubDate>Mon, 15 Nov 2021 00:00:00 +0000</pubDate><guid>https://kooroshmoslemi.github.io/posts/examination-timetabling/</guid><description>&lt;p&gt;This project was a collaboration with &lt;a href="https://ostadgeorge.github.io/" target="_blank" rel="noopener"&gt;my friend&lt;/a&gt; for the combinatorial optimization course, instructed by &lt;a href="https://scholar.google.com/citations?user=psOw7bMAAAAJ&amp;amp;hl=en" target="_blank" rel="noopener"&gt;Dr. Hooshmand&lt;/a&gt;. Our task was to create a mid-term exam schedule for the entire MCS department at the &lt;a href="https://aut.ac.ir/" target="_blank" rel="noopener"&gt;AmirKabir University of Technology&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Selection&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://en.wikipedia.org/wiki/Selection_%28genetic_algorithm%29#Roulette_Wheel_Selection" target="_blank" rel="noopener"&gt;Roulette Wheel Selection&lt;/a&gt; was utilized for the selection step.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Crossover and Mutation&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A uniform crossover was used as follows:
+&lt;img src="https://drive.google.com/thumbnail?id=1LHsOGQDDpAAvYr5uz2NmEFiJjPtZRakv&amp;amp;sz=w640-h480"
+alt="Uniform Crossover"
+class="center"
+&gt;
+&lt;/li&gt;
+&lt;li&gt;The initial population was not entirely random. Instead, the process considered the network&amp;rsquo;s existing connections to avoid uninteresting divisions of unconnected nodes. This approach restricts the search space and promotes faster convergence.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Solving a Real Examination Timetabling Problem</title><link>https://kooroshmoslemi.github.io/posts/examination-timetabling/</link><pubDate>Mon, 15 Nov 2021 00:00:00 +0000</pubDate><guid>https://kooroshmoslemi.github.io/posts/examination-timetabling/</guid><description>&lt;p&gt;This project was a collaboration with &lt;a href="https://ostadgeorge.github.io/" target="_blank" rel="noopener"&gt;my friend&lt;/a&gt; for the combinatorial optimization course, instructed by &lt;a href="https://scholar.google.com/citations?user=psOw7bMAAAAJ&amp;amp;hl=en" target="_blank" rel="noopener"&gt;Dr. Hooshmand&lt;/a&gt;. Our task was to create a mid-term exam schedule for the entire MCS department at the &lt;a href="https://aut.ac.ir/" target="_blank" rel="noopener"&gt;AmirKabir University of Technology&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;The primary challenge was to devise a schedule that accommodated all students, ensuring that no student had more than one exam on any given day and that there were adequate gaps between exams. Given that each student had a unique set of courses, satisfying everyone&amp;rsquo;s schedule was a complex problem.&lt;/p&gt;</description></item><item><title>Playing Lunar Lander with Expected Sarsa and a Neural Network</title><link>https://kooroshmoslemi.github.io/posts/playing-lunar_lander/</link><pubDate>Sun, 14 Nov 2021 00:00:00 +0000</pubDate><guid>https://kooroshmoslemi.github.io/posts/playing-lunar_lander/</guid><description>&lt;img src="https://drive.google.com/thumbnail?id=1Vr-gslm25pxx3cYWNX2gceyudy3gAVrY&amp;amp;sz=w1024-h768"
 alt="Final Lunar Lander Policy"
 class="center"
