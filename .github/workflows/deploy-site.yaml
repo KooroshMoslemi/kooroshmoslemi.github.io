@@ -26,29 +26,6 @@ jobs:
         echo "${RUNNER_TEMP}/dart-sass" >> "$GITHUB_PATH"
         "${RUNNER_TEMP}/dart-sass/sass" --version
 
-    - name: Install Dart Sass
-      run: |
-        DART_SASS_VERSION=1.108.2
-        curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -xz -C "${RUNNER_TEMP}"
-        echo "${RUNNER_TEMP}/dart-sass" >> "$GITHUB_PATH"
-        "${RUNNER_TEMP}/dart-sass/sass" --version
-
-    - name: Install Dart Sass
-      run: |
-        DART_SASS_VERSION=1.108.2
-        curl -fsSL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -xz -C "${RUNNER_TEMP}"
-        echo "${RUNNER_TEMP}/dart-sass" >> "$GITHUB_PATH"
-        "${RUNNER_TEMP}/dart-sass/sass" --version
-
-    - name: Install Dart Sass
-      run: |
-        DART_SASS_VERSION="1.108.2"
-        curl -fsSLO "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
-        tar -xzf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" -C "${RUNNER_TEMP}"
-        rm -f "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
-        echo "${RUNNER_TEMP}/dart-sass" >> "$GITHUB_PATH"
-        "${RUNNER_TEMP}/dart-sass/sass" --version
-
     - name: Update Hugo Modules
       run: hugo mod tidy
 
